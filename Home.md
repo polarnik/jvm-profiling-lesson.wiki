@@ -8,39 +8,19 @@ Welcome to the jvm-profiling-lesson wiki!
 
 # Manual JVM Profiling
 
-<details>
+* [Profiling with JDK Flight Recorder](Profiling-with-JDK-Flight-Recorder)
+* [Profiling with VisualVM](Profiling-with-VisualVM)
+* [Profiling with SJK](Profiling-with-SJK)
+* [Profiling with JProfiler](Profiling-with-JProfiler)
 
-## Profiling with JDK Flight Recorder
-
-## Profiling with VisualVM
-
-## Profiling with SJK
-
-## Profiling with JProfiler
-
-</details>
 
 # Manual Analyze profiling results
 
-<details>
-
-## Analyze
-
-* Threads diagram
-* Threads states (duration)
-* ThreadDumps statistics
-
-[details](AnalyzeResults)
-
-## Analyze with JDK Flight Recorder
-
-## Analyze with VisualVM
-
-## Analyze with SJK
-
-## Analyze with JProfiler
-
-</details>
+* [Analyze Results (common)](Analyze-Results)
+* [Analyze with JDK Flight Recorder](Analyze-with-JDK-Flight-Recorder)
+* [Analyze with VisualVM](Analyze-with-VisualVM)
+* [Analyze with SJK](Analyze-with-SJK)
+* [Analyze with JProfiler](Analyze-with-JProfiler)
 
 
 # Automation JVM Profiling
@@ -53,8 +33,5 @@ Welcome to the jvm-profiling-lesson wiki!
 
 ## View git branches
 
-
-
-## 
 
 </details>
