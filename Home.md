@@ -4,7 +4,7 @@ Welcome to the jvm-profiling-lesson wiki!
 
 # Setup Environment
 
-[tools and links](Setup-Environment)
+* [Tools and Links](Setup-Environment)
 
 # Manual JVM Profiling
 
