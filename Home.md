@@ -63,7 +63,7 @@ For Microsoft Windows
 * Threads states (duration)
 * ThreadDumps statistics
 
-[details](Analyze_common)
+[details](Analyze Results)
 
 ## Analyze with JDK Flight Recorder
 
